@@ -1,5 +1,7 @@
 # @wexio/messenger-widget-vue
 
+## 1.10.1
+
 ## 1.10.0
 
 ## 1.9.4
