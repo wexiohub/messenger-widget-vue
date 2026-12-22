@@ -1,5 +1,11 @@
 # @wexio/messenger-widget-vue
 
+## 1.10.5
+
+### Patch Changes
+
+- a91b9c2: Fix: a widget no longer shows another widget's language. The visitor's saved language is now stored per widget (`wexio-locale-<public key>`) and never overrides an operator-pinned language from another widget; the loader's `?lang=` is no longer persisted, and the old global `wexio-locale` cookie is ignored and cleaned up. In the React and web-component embeds, a saved language outside the operator's `supportedLocales` is ignored.
+
 ## 1.10.4
 
 ## 1.10.3
