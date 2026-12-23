@@ -1,5 +1,11 @@
 # @wexio/messenger-widget-vue
 
+## 1.10.6
+
+### Patch Changes
+
+- 44e531d: Booking: a returning visitor whose last location is known (the backend's `lastLocationId`, else the one picked in this browser) is first asked "Book at this location?" with Yes / "No, another location"; Yes goes straight on with that location, No shows the list. Slots are never requested without a location when there are several. Within a day, the first five times are the backend's top-ranked ones (the times that keep the staff's day without gaps), shown in time order; "+N more" still lists every time grouped by morning, afternoon and evening.
+
 ## 1.10.5
 
 ### Patch Changes
